@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /mnt/c/Users/SSAFY/Desktop/hawon/02-pjt/test/AI-test/ai-car -name *.json -o -name *.txt -o -name *.yaml)",
+      "Bash(wc -l python3 -c \":*)"
+    ]
+  }
+}
